@@ -53,8 +53,8 @@ modules:
 
     sources:
       - type: file
-        url: https://github.com/5rahim/seanime/releases/download/v3.10.5/seanime-denshi-3.10.5_Linux_x86_64.AppImage
-        sha256: c0e7415c4fb89632a13a34a2bcc6ad83676f8d721c3b37e2632c9b26754f90ad
+        url: https://github.com/5rahim/seanime/releases/download/v3.10.6/seanime-denshi-3.10.6_Linux_x86_64.AppImage
+        sha256: 01e371749fa6b5996e23ae2cdcb8d9f1b2df36a28976ef417dfba3b4a059bbe8
         dest-filename: seanime-denshi.AppImage
         x-checker-data:
           type: github-releases
